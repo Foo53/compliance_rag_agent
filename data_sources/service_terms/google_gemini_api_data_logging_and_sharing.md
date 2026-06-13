@@ -1,0 +1,415 @@
+# Gemini API Data Logging and Sharing
+
+Source: https://ai.google.dev/gemini-api/docs/logs-policy
+
+Data Logging and Sharing | Gemini API | Google AI for Developers Skip to main content
+
+/
+
+English
+
+Deutsch
+
+Español – América Latina
+
+Français
+
+Indonesia
+
+Italiano
+
+Polski
+
+Português – Brasil
+
+Shqip
+
+Tiếng Việt
+
+Türkçe
+
+Русский
+
+עברית
+
+العربيّة
+
+فارسی
+
+हिंदी
+
+বাংলা
+
+ภาษาไทย
+
+中文 – 简体
+
+中文 – 繁體
+
+日本語
+
+한국어
+
+Get API key Cookbook Community Sign in
+
+Docs API reference
+
+Gemini API
+
+Docs
+
+API reference
+
+Get API key
+
+Cookbook
+
+Community
+
+Get started
+
+Overview
+
+Quickstart
+
+API keys
+
+Libraries
+
+Pricing
+
+Interactions API
+
+Coding agent setup
+
+Models
+
+All models
+
+Current: Gemini 3.5
+
+Nano Banana
+
+Veo
+
+Lyria 3
+
+Lyria RealTime
+
+Imagen
+
+Text-to-speech
+
+Live
+
+Live Translate
+
+Embeddings
+
+Robotics
+
+Core capabilities
+
+Text
+
+Image
+
+Image generation 🍌
+
+Image understanding
+
+Video
+
+Video generation
+
+Video understanding
+
+Documents
+
+Speech and audio
+
+Speech generation
+
+Audio understanding
+
+Thinking
+
+Thought signatures
+
+Structured outputs
+
+Function calling
+
+Long context
+
+Agents
+
+Overview
+
+Quickstart
+
+Antigravity Agent
+
+Building managed agents
+
+Environments
+
+Deep Research Agent
+
+Tools
+
+Overview
+
+Google Search
+
+Google Maps
+
+Code execution
+
+URL context
+
+Computer Use
+
+File Search
+
+Combine Tools and Function calling
+
+Live API
+
+Overview
+
+Get started
+
+Get started using the GenAI SDK
+
+Get started using raw WebSockets
+
+Capabilities
+
+Live Translation
+
+Tool use
+
+Session management
+
+Ephemeral tokens
+
+Best practices
+
+Optimization
+
+Overview
+
+Batch API
+
+Webhooks
+
+Flex inference
+
+Priority inference
+
+Context caching
+
+Guides
+
+Streaming
+
+File input
+
+Input methods
+
+Files API
+
+OpenAI compatibility
+
+Media resolution
+
+Token counting
+
+Prompt engineering
+
+Logs and datasets
+
+Get started with logs
+
+Data logging and sharing
+
+Safety
+
+Safety settings
+
+Safety guidance
+
+Frameworks
+
+LangChain & LangGraph
+
+CrewAI
+
+LlamaIndex
+
+Vercel AI SDK
+
+Temporal
+
+Resources
+
+Release notes
+
+Deprecations
+
+Migration
+
+Migrate to Gen AI SDK
+
+Migrate to Interactions API
+
+Interactions breaking changes (May 2026)
+
+Rate limits
+
+Billing info
+
+API troubleshooting
+
+Status
+
+Partner and library integrations
+
+Google AI Studio
+
+Quickstart
+
+Vibe code in Build mode
+
+Developing Full-Stack Apps
+
+Build Android Apps
+
+Deploying your app
+
+Agents in AI Studio Playground
+
+Try out LearnLM
+
+Troubleshooting
+
+Access for Workspace users
+
+Google Cloud Platform
+
+Gemini Enterprise Agent Platform Gemini API
+
+OAuth authentication
+
+Policies
+
+Terms of service
+
+Available regions
+
+Abuse monitoring
+
+Feedback information
+
+Gemini Deep Research is now available in preview with collaborative planning, visualization, MCP support, and more.
+
+Home
+
+Gemini API
+
+Docs
+
+Send feedback
+
+# Data Logging and Sharing
+
+This page outlines the storage and management of Gemini API logs , which are developer-owned API data from supported Gemini API calls for projects with billing enabled. Logs encompass the entire process from a user's request to the model's response.
+
+## 1. Data that can be shared
+
+As a project owner you have the choice to opt-in to logging of Gemini API calls, for your own use or for feedback and sharing with Google to help us continually improve our models.
+
+With logging enabled, you can help us build AI systems that continue to be valuable for developers across various fields and use cases by choosing to contribute the following data for product improvements and model training:
+
+Datasets: Use the Logs and Datasets interface of Google AI Studio to choose logs (requests, responses, metadata etc.) of interest from supported Gemini API calls; contributed through inclusion in datasets, with the option to opt-out during dataset creation.
+
+Feedback: When reviewing logs, you can provide feedback; including thumbs up/down ratings and any written comments you provide.
+
+When you share a dataset with Google, your logs in that dataset, including requests and responses, will be processed in accordance with our Terms for " Unpaid Services ," meaning the dataset may be used to develop and improve Google products, services, and machine learning technologies, including improving and training our models. Do not include personal, sensitive, or confidential information.
+
+Note: Options are dependent on your location.
+
+## 2. How we use your data
+
+Logs will expire after 55 days by default. They will become unavailable after this period. Datasets can be created to retain logs of interest or value beyond this period for downstream use cases and optional contribution to model improvements. Logs stored in datasets do not have set expiry dates, however each project has a default storage limit of up to 1,000 logs.
+
+By default, because logging is only available for billing-enabled projects, prompts and responses within logs are not used for product improvement or development, in accordance with our Terms on data use.
+
+If you choose to share datasets of your logs with Google, those datasets will be used as real-world demonstration data to better understand the diversity of domains and contexts AI systems and applications are used in. This data may be used to improve model quality, and inform the training and evaluation of future models and services. This data is processed in accordance with our data use terms for Unpaid Services . Accordingly, human reviewers may read, annotate, and process the API inputs and outputs you share. Before data is used for model improvement, Google takes steps to protect user privacy as part of this process. This includes disconnecting this data from your Google Account, API key, and Cloud project before reviewers see or annotate it.
+
+## 3. Data permissions
+
+By opting-in to contributing API data, you confirm that you have the necessary permissions for Google to process and use the data as described in this documentation. Please do not contribute logs containing sensitive, confidential, or proprietary information obtained through the paid service . The license you grant to Google under the " Submission of Content " section in the API Terms also extends, to the extent required under applicable law for our use, to any content (e.g., prompts, including associated system instructions, cached content, and files such as images, videos, or documents) you submit to the Services and to any generated responses.
+
+## 4. Data sharing and feedback
+
+You can help us advance the frontier of AI research, the Gemini API and Google AI Studio by opting in to share your data as examples, enabling us to continually improve our models across various contexts and build AI systems that continue to be valuable to developers across various fields and use cases.
+
+Send feedback
+
+Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
+
+Last updated 2026-06-01 UTC.
+
+Need to tell us more? [[["Easy to understand","easyToUnderstand","thumb-up"],["Solved my problem","solvedMyProblem","thumb-up"],["Other","otherUp","thumb-up"]],[["Missing the information I need","missingTheInformationINeed","thumb-down"],["Too complicated / too many steps","tooComplicatedTooManySteps","thumb-down"],["Out of date","outOfDate","thumb-down"],["Samples / code issue","samplesCodeIssue","thumb-down"],["Other","otherDown","thumb-down"]],["Last updated 2026-06-01 UTC."],[],[]]
+
+Terms
+
+Privacy
+
+Manage cookies
+
+English
+
+Deutsch
+
+Español – América Latina
+
+Français
+
+Indonesia
+
+Italiano
+
+Polski
+
+Português – Brasil
+
+Shqip
+
+Tiếng Việt
+
+Türkçe
+
+Русский
+
+עברית
+
+العربيّة
+
+فارسی
+
+हिंदी
+
+বাংলা
+
+ภาษาไทย
+
+中文 – 简体
+
+中文 – 繁體
+
+日本語
+
+한국어
